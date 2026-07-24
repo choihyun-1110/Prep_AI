@@ -1,0 +1,6 @@
+{
+  "name": "Defense-Data Nexus (DDN)",
+  "description": "무기체계 통합 기술데이터 정제 및 설계 지원 플랫폼 (ICD 엑셀 파싱, 자동 검증, C++ 코드 생성, 데이터 대시보드)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
